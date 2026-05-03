@@ -190,7 +190,7 @@ class AppTheme {
           color: AppDesign.cardBorder,
           thickness: 1,
         ),
-        dialogTheme: DialogTheme(
+        dialogTheme: DialogThemeData(
           backgroundColor: AppDesign.surface,
           shape:
               RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
